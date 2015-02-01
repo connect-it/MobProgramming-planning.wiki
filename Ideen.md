@@ -16,6 +16,6 @@ Für das Matchmaking, Authentifizierung, Push-Notifications etc. könnten wir au
 Zur Schummel-App:
 Wir könnten die Schummel-App auch in ein anderes Licht rücken -> Thema Remote-Nachhilfe. Bild mit Problem wird gepostet. Nachhilfelehrer, der sich dafür gewappnet fühlt, bietet seine Hilfe an. P2P Verbindung wird aufgebaut und gemeinsam wird das Problem gelöst – mittels VoIP und Kamera-Sharing.
 
-## Fallbeil App – Nachhlatiger Konsum
+## Fallbeil App – Nachhaltiger Konsum
 Online Einkauf mit bewusster Kaufentscheidung.
 Details sind einigen schon bekannt, wären hier eventuell etwas zu blutig -;)
